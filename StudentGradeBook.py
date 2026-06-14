@@ -34,14 +34,19 @@ if five_pairs.get("Ethan") is None:
 student_name = input("Please enter a student: ")
 if student_name == "Micheal":
     five_pairs.get("Micheal")
+    print(f"Micheal's grade is: {five_pairs.get('Micheal')}")
 if student_name == "Hannah":
     five_pairs.get("Hannah")
+    print(f"Hannah's grade is: {five_pairs.get('Hannah')}")
 if student_name == "Daniel":
     five_pairs.get("Daniel")
+    print(f"Daniel's grade is: {five_pairs.get('Daniel')}")
 if student_name == "Josephine":
     five_pairs.get("Josephine")
+    print(f"Josephine's grade is: {five_pairs.get('Josephine')}")
 if student_name == "Ethan":
     five_pairs.get("Ethan")
+    print(f"Ethan's grade is: {five_pairs.get('Ethan')}")
 
 
 min(five_pairs.values())
